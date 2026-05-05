@@ -1,0 +1,16 @@
+pandas>=2.2
+numpy>=2.0
+scikit-learn>=1.7
+xgboost>=3.0
+lightgbm>=4.6
+shap>=0.51
+streamlit>=1.55
+plotly>=6.0
+fastapi>=0.115
+uvicorn>=0.35
+joblib>=1.5
+matplotlib>=3.10
+seaborn>=0.13
+scipy>=1.13
+pydantic>=2.0
+requests>=2.32
